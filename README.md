@@ -1,5 +1,5 @@
-
-
-
-1. Run `npm install`
-2. Run `npm run dev`
+<<<<<<< HEAD
+your local content
+=======
+remote GitHub content
+>>>>>>> origin/main
